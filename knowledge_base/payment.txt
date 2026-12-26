@@ -1,0 +1,37 @@
+SHOPEASE PAYMENT SUPPORT INFORMATION
+
+1. ACCEPTED PAYMENT METHODS
+ShopEase accepts:
+- UPI
+- Debit Cards
+- Credit Cards
+- Net Banking
+
+2. FAILED PAYMENT
+If a payment fails, customers should check
+their bank balance and transaction status.
+
+3. MONEY DEDUCTED BUT ORDER NOT PLACED
+If money is deducted but the order is not
+confirmed, customers should contact support.
+
+4. REFUND FOR FAILED PAYMENT
+Refunds for failed transactions are generally
+processed according to the bank or payment provider.
+
+5. DUPLICATE PAYMENT
+If a customer makes a duplicate payment,
+they should contact customer support.
+
+6. PAYMENT SECURITY
+Customers should never share their OTP,
+PIN or password with anyone.
+
+7. PAYMENT CONFIRMATION
+A successful payment should generate
+an order confirmation.
+
+8. CUSTOMER SUPPORT
+Email: support@shopease.example
+Working Hours: Monday to Saturday,
+9:00 AM to 6:00 PM.
