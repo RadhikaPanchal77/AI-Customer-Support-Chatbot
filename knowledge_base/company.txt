@@ -1,0 +1,23 @@
+COMPANY NAME: ShopEase
+
+ABOUT US:
+ShopEase is an online shopping company.
+It provides electronics, clothing and home products.
+
+CUSTOMER SUPPORT:
+Our customer support team helps customers
+with orders, payments, returns and refunds.
+
+WORKING HOURS:
+Monday to Saturday
+9:00 AM to 6:00 PM
+
+CONTACT EMAIL:
+support@shopease.example
+
+OUR SERVICES:
+1. Online shopping
+2. Order tracking
+3. Payment assistance
+4. Product information
+5. Return and refund support
