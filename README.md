@@ -1,48 +1,47 @@
-# ShopEase AI Customer Support Chatbot
+ShopEase Customer Support Chatbot
 
-## Project Description
-ShopEase is an AI-powered customer support chatbot
-built using Python, Gemini AI, FAISS and Streamlit.
+Project Description
 
-It helps customers get information about products,
-payments, shipping, refunds and company policies.
+This project is a customer support chatbot developed using Python. It interacts with users and provides answers to common customer questions about products, prices, payments, refunds, returns, and shipping.
 
-## Technologies Used
-- Python
-- Google Gemini AI
-- FAISS
-- Sentence Transformers
-- NumPy
-- Streamlit
+Objectives
 
-## Project Structure
+- Develop a simple customer support chatbot.
+- Understand Python programming.
+- Learn how to work with a knowledge base.
+- Retrieve relevant information based on user questions.
+- Provide helpful responses to customers.
+- Handle unknown questions.
 
-ShopEase-AI-Customer-Support-Chatbot/
-- app.py
-- requirements.txt
-- knowledge_base/
-  - company.txt
-  - products.txt
-  - faq.txt
-  - shipping.txt
-  - payment.txt
-  - refund.txt
-- screenshots/
+Technologies Used
 
-## Installation
+- Python 3
+- Visual Studio Code
 
-Install the required libraries:
+Features
 
-pip install -r requirements.txt
+- Welcome message for customers.
+- Answers questions about available products.
+- Provides product price information.
+- Gives return and refund information.
+- Explains available payment methods.
+- Provides shipping and delivery information.
+- Searches the knowledge base for relevant answers.
+- Handles unknown questions.
 
-## Run the Application
+How to Run
 
-streamlit run app.py
+1. Open the project folder in Visual Studio Code.
+2. Open the terminal.
+3. Install the required packages using "pip install -r requirements.txt".
+4. Configure the required API key securely.
+5. Run the application using "streamlit run app.py".
+6. Open the local URL displayed in the terminal.
 
-## API Key Setup
+Project Name
 
-Set GEMINI_API_KEY in Streamlit secrets.
-Never upload your API key to GitHub.
+ShopEase Customer Support Chatbot
 
-## Developer
-Radhika
+Author
+
+Radhika Panchal
